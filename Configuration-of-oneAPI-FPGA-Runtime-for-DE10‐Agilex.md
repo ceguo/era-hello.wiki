@@ -30,7 +30,7 @@ We need to be very careful about Linux updates because:
 
 During installation, please do not select “download and apply updates during installation”. This will install Linux kernel 5.15 without preserving 5.8, and it will be very difficult to downgrade.
 
-Note that it is very difficult to avoid the update. For example, using DPKG to avoid kernel updates or remove unused kernels will break the PCIe driver for the FPGA card. Also, the following commands will NOT stop APT from updating the kernel:
+Note that it is very difficult to avoid the update after installing Ubuntu. For example, using DPKG to avoid kernel updates or remove unused kernels will break the PCIe driver for the FPGA card. Also, the following commands will NOT stop APT from updating the kernel:
 
 ```bash
 sudo apt-mark hold 5.8.0-41-generic
