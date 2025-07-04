@@ -1,5 +1,3 @@
-# Configuration of oneAPI FPGA Runtime for DE10-Agilex
-
 **Author:** Ce Guo
 
 **Date:** 3 July 2025
